@@ -36,6 +36,17 @@ Open `http://localhost:3000` in your browser.
 npm test
 ```
 
+## Repository Contents
+
+- `server.js` — Express backend & REST API
+- `src/db.js` — SQLite (`node:sqlite`) persistence & validation
+- `public/` — Responsive frontend (`index.html`, `styles.css`, `app.js`)
+- `tests/api.test.js` — Automated integration tests (`npm test`)
+- `screenshots/` — Live application screenshots (desktop light/dark & mobile)
+- `Campus_Lost_Found_Presentation.pptx` — Updated full-stack presentation with screenshots & GitHub link
+- `Campus_Lost_Found_Project_Report.docx` & `.pdf` — Complete project report with architecture, API docs, screenshots & test results
+- `Campus_Lost_Found_Demo_Video.mp4` — Two-minute narrated full-stack walkthrough video
+
 ## API Endpoints
 
 - `GET /api/health` — Health check
