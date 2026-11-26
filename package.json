@@ -1,0 +1,23 @@
+{
+  "name": "campus-lost-and-found",
+  "version": "1.0.0",
+  "description": "Campus Lost & Found full-stack web platform built with HTML5, CSS3, Vanilla JS, Node.js, Express, and SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/api.test.js"
+  },
+  "keywords": [
+    "lost-and-found",
+    "campus",
+    "express",
+    "sqlite",
+    "full-stack"
+  ],
+  "author": "Thanuj D (ENG25AD0103)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

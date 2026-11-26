@@ -1,0 +1,45 @@
+# Campus Lost & Found
+
+A full-stack web platform to report, search, and return lost and found items on campus.
+
+- **Author:** Thanuj D (`ENG25AD0103`, Section B)
+- **Department:** CSE (Artificial Intelligence & Data Science), Dayananda Sagar University
+- **Course:** Full Stack Development
+
+## Features
+
+- **Report an Item:** Post lost or found items with type toggle, item name, category, campus location, date, contact details, description, and optional photo upload.
+- **Colour-Coded Board:** Pink accents for **Lost** items and Teal accents for **Found** items, with dimmed styling for **Returned** items.
+- **Live Search & Filters:** Filter instantly by keyword (name, location, description), type (`All`, `Lost`, `Found`), category, and status (`All`, `Open Only`, `Returned Only`).
+- **Return Tracking & Deletion:** Mark items as returned or reopen them, delete entries, and track live header counts (`Lost`, `Found`, `Returned`).
+- **Dark & Light Mode:** Toggle between light and dark themes (persisted in `localStorage`).
+- **Full-Stack Persistence:** Express REST API backed by SQLite (`node:sqlite`), persisting all posts across refreshes and server restarts.
+
+## Tech Stack
+
+- **Frontend:** HTML5, CSS3 (Grid, Flexbox, CSS Variables, Responsive & Dark Mode), Vanilla JavaScript, Google Fonts (`Sora`)
+- **Backend:** Node.js, Express
+- **Database:** SQLite (`node:sqlite`)
+
+## Getting Started
+
+```bash
+npm install
+npm start
+```
+
+Open `http://localhost:3000` in your browser.
+
+### Run Tests
+
+```bash
+npm test
+```
+
+## API Endpoints
+
+- `GET /api/health` — Health check
+- `GET /api/items?q=&type=&category=&status=` — Fetch filtered items and live counter stats
+- `POST /api/items` — Validate and create a lost/found item
+- `PATCH /api/items/:id` — Toggle or set `claimed` (returned) status
+- `DELETE /api/items/:id` — Delete an item
